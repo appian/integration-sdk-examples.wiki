@@ -85,7 +85,7 @@ Issues that may arise when the user is using the Integration SDK objects from wi
 #### Integration template executes more than once
 * If the template executes a `WRITE` action (such as sending a document or inserting data), then the `SimpleIntegrationTemplate`/`IntegrationTemplate` class should be annotated with `@IntegrationTemplateType(IntegrationTemplateRequestPolicy.WRITE)`
 
-#### Integration execution ignores required property
+#### A null pointer exception on a required field
 * The required property only enforces requiredness in the Integration Designer
 * Ensure the integration execute method contains handling for null values, even the required values
 
