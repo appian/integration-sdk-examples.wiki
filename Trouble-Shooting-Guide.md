@@ -58,7 +58,7 @@ Issues that may arise while configuring applications and objects within the Appi
 * Ensure the images have the correct paths and are named correctly
 * For more information see the developer guide
 
-#### 500 Box with *Value not present* message
+#### 500 Box with *No value present* message
 * If you are using the Client library and creating new `LocalTypeDescriptor`: ensure that the `LocalTypeDescriptor` is registered by calling `localTypeProperty()`
 * If you are using the Core library: ensure that all Local Types that are used in the `ConfigurationDescriptor` are passed to the `StateGenerator` constructor
 
